@@ -31,6 +31,7 @@ document.querySelectorAll('.shot').forEach(s => s.addEventListener('click', () =
   set = [...s.closest('section').querySelectorAll('.shot')];
   show(set.indexOf(s));
   box.showModal();
+  box.querySelector('[data-a=close]').focus(); // 플레이어가 아닌 닫기 버튼에 포커스 → Esc로 닫힘
 }));
 box.addEventListener('close', () => stage.replaceChildren());
 box.addEventListener('click', e => {
